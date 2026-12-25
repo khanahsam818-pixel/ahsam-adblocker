@@ -138,7 +138,7 @@ body{overflow-x:hidden}
 <li>Your Pro expiry date (if you buy Pro)</li>
 <li>How many days you actively use the app (counted on the days the app checks your account)</li>
 <li>How many ads the app has blocked for you (blocked count)</li>
-<li>A hash of a random device ID created inside the app, so one Pro account works on one mobile only. This is not your phone's hardware ID, and the original ID is not stored</li>
+<li>A hashed device identifier (a one-way hash of your phone's Android ID, made inside the app), so one Pro account works on one mobile only and your Pro comes back if you reinstall the app on the same phone. The original Android ID is never sent to or stored on our server, and this identifier is not used for ads or tracking. It is removed when your account is deleted</li>
 <li>For Pro payment only: your name and mobile number entered in the app, the payment amount, and the sender number shown in our Easypaisa history, so we can match and confirm your Easypaisa payment. Payment is by Easypaisa only for now; JazzCash is coming soon — please do not pay by JazzCash yet</li>
 <li>For security, our server keeps an admin record of actions such as payment approval and admin login attempts, including the IP address of admin login attempts</li>
 </ul>
