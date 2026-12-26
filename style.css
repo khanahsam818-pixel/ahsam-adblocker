@@ -1,15 +1,15 @@
-:root{--bg:#0a0a0b;--panel:#141416;--panel2:#1b1b1f;--line:#2a2a30;--text:#f5f2ee;--muted:#b8b3ac;--orange:#ff7a00;--orange2:#ffa53d;--green:#35d07f}
+:root{--bg:#0a0603;--panel:#141416;--panel2:#1b1b1f;--line:#2a2a30;--text:#f5f2ee;--muted:#b8b3ac;--orange:#f96d00;--orange2:#ffa53d;--green:#35d07f}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.65}
 a{color:var(--orange2);text-decoration:none}
 a:hover{text-decoration:underline}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;z-index:10;background:rgba(10,10,11,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:10;background:rgba(10,6,3,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:12px;font-weight:900;font-size:20px;color:var(--text)}
 .logo:hover{text-decoration:none}
-.shield{width:42px;height:42px;border-radius:12px;background:linear-gradient(145deg,var(--orange),#c24e00);display:grid;place-items:center;font-size:22px;color:#fff;box-shadow:0 8px 24px rgba(255,122,0,.35)}
+.shield{width:42px;height:42px;border-radius:12px;overflow:hidden;flex:none;display:block;box-shadow:0 8px 24px rgba(249,109,0,.35)}.shield svg{width:100%;height:100%;display:block}
 .logo small{display:block;font-size:11px;letter-spacing:.14em;color:var(--orange2);font-weight:800}
 nav.links{display:flex;gap:20px;flex-wrap:wrap;font-size:15px;font-weight:600}
 nav.links a{color:var(--muted)}
@@ -105,3 +105,4 @@ body{overflow-x:hidden}
   .price{font-size:32px}
   .card,.plan,.honest,.paybox,.step{padding:20px}
 }
+.official-rule{margin-top:28px;padding:16px 18px;border:1px solid rgba(249,109,0,.45);border-radius:14px;background:rgba(249,109,0,.08);color:var(--muted);font-size:14px;text-align:center}
